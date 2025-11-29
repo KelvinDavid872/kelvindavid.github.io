@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thoughts | Kelvin David</title>
+  <link rel="icon" href="logo.png" type="image/png">
+  <style>
+    body {
+      background: url(skybackground.jpg) no-repeat center center fixed;
+      background-size: cover;
+      color: #ffffff;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0,.7);
+      opacity: 0;
+      transition: opacity 0.8s ease-in-out;
+    }
+    body.fade-in{
+      opacity: 1;
+    }
+    header {
+      padding: 20px;
+      text-align: center;
+      font-size: 2.2rem;
+      font-weight: bold;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 15px;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(6px);
+    }
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 1.1rem;
+      padding-bottom: 3px;
+      border-radius: 8px;
+      transition: 0.3s;
+      margin: 0 15px;
+      position: relative;
+    }
+    nav a:hover {
+      background: rgba(255, 255, 255, 0.25);
+    }
+    nav a:hover::after{
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0%;
+      height: 2px;
+      background: yellow;
+      transition: width 0.3s ease-in-out;  
+    }
+    nav a:hover::after{
+      width: 100%;
+    }
+    .content {
+      max-width: 800px;
+      margin: 40px auto;
+      background: rgba(24, 23, 23, 0.15);
+      padding: 25px;
+      border-radius: 15px;
+      backdrop-filter: blur(6px);
+      font-size: 1.1rem;
+    }
+    h2 {
+      text-align: center;
+      border-bottom: 3px solid yellow;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+    .textGlass {
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 20px;
+    padding: 20px 25px;
+    margin: 20px 0;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.25);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.textGlass:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 26px rgba(0,0,0,0.45);
+}
+.site-footer {
+    margin-top: 40px;
+    padding: 25px 10px;
+    background: rgba(0,0,0,0.4);
+    backdrop-filter: blur(8px);
+    text-align: center;
+    color: #e6e6e6;
+    font-size: 0.95rem;
+    border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+.site-footer p {
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+  </style>
+</head>
+<body>
+
+<header>My Thoughts</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="quotes.html">Quotes</a>
+  <a href="stories.html">Stories</a>
+  <a href="thoughts.html">My Thoughts</a>
+</nav>
+
+<div class="textGlass">
+  <h2>Reflections and Discussions</h2>
+  <h3>The Space Between Belief and Doctrine</h3>
+  <p>Not an easy topic, a topic that sparks heated debates;In my view, spirituality and organized religion often travel the same road but follow different maps. I believe in a supreme presence that orders and holds us — not necessarily the exact, doctrinal picture some congregations teach, but a living mystery that invites us to do good. I do not dismiss the Bible or the sincere faith of countless people; its stories and teachings have shaped conscience and courage across generations. Still, I am uneasy when institutional practices overshadow simple, everyday goodness — when ritual becomes requirement, or when the language of giving slips into pressure. True faith, to me, shows itself in quiet service, honest living, and compassion rather than in how much one brings in an offering plate. If a church wants giving to sustain community work, transparency, kindness, and clear guidance (not coercion) will keep faith healthy and hearts willing.</p>
+</div>
+<script>
+    window.addEventListener("load", () => {
+        document.body.classList.add("fade-in");
+    });
+</script>
+<footer class="site-footer">
+    <p> © 2025 Kelvin David - A home for quotes, stories & reflections.</p>
+  </footer>
+</body>
+</html>

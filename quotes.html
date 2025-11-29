@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quotes | Kelvin David</title>
+  <link rel="icon" href="logo.png" type="image/png">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-image: url("Quotes background.jpg");
+      opacity: 0;
+      transition: opacity 0.8s ease-in-out;
+    }
+    body.fade-in{
+      opacity: 1;
+    }
+    header {
+      padding: 20px;
+      text-align: center;
+      font-size: 2.2rem;
+      font-weight: bold;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 15px;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(25px);
+    }
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 1.1rem;
+      padding-bottom: 3px;
+      border-radius: 8px;
+      transition: 0.3s;
+      margin: 0 15px;
+      position: relative;
+    }
+    nav a:hover {
+      background: rgba(182, 8, 8, 0.25);
+    }
+    nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background: rgb(240, 236, 10);
+    transition: width 0.3s ease-in-out;
+}
+nav a:hover::after {
+    width: 100%;
+}
+    .content {
+      max-width: 800px;
+      margin: 40px auto;
+      background: rgba(187, 184, 184, 0.959);
+      padding: 25px;
+      border-radius: 15px;
+      backdrop-filter: blur(8px);
+      font-size: 1.1rem;
+    }
+    h2 {
+      text-align: center;
+      border-bottom: 3px solid rgb(240, 236, 7);
+      padding-bottom: 5px;
+     
+    }
+    .quote-box {
+  background: rgba(255, 255, 255, 0.986);
+  padding: 20px;
+  margin: 25px 0;
+  border-left: 5px solid yellow;
+  border-radius: 12px;
+  backdrop-filter: blur(4px);
+}
+.quote-text {
+  font-size: 1.2rem;
+  font-style: italic;
+}
+.quote-author {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #ffe066;
+}
+.quote-explanation {
+  margin-top: 12px;
+  font-size: 1rem;
+  opacity: 0.95;
+}
+.divider {
+    border: 0;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #ccc, transparent);
+    margin: 20px 0;
+  }
+
+  .quote {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #333;
+  }
+
+  .author {
+    font-style: italic;
+    color: #555;
+    margin-bottom: 5px;
+  }
+
+  .meaning {
+    color: #444;
+    margin-bottom: 10px;
+  }
+  .overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45); /* adjust 0.45 to darker/lighter */
+    z-index: -1;}
+.site-footer {
+    margin-top: 40px;
+    padding: 25px 10px;
+    background: rgba(0,0,0,0.4);
+    backdrop-filter: blur(8px);
+    text-align: center;
+    color: #e6e6e6;
+    font-size: 0.95rem;
+    border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+.site-footer p {
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+.quote-box :hover{
+  transform: translateY(-4px);
+    box-shadow: 0 12px 26px rgba(0,0,0,0.45);
+}
+  </style>
+</head>
+<body>
+
+<header>Best Quotes</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="stories.html">Stories</a>
+  <a href="thoughts.html">Thoughts</a>
+</nav>
+
+<div class="content">
+  <h2>My Collection of Inspiring Quotes</h2>
+  <div class="quote-box">
+  <p class="quote-text">“A good dancer knows when to leave the stage”</p>
+  <p class="quote-author">— Prof.Patrick L.O Lumumba</p>
+  <p class="quote-explanation">Thought…..No matter how good you are if you stay for too long you spoil it. Play your part and leave to watch new generation take over. You let youreslf become a guide. Avoid the messiah sydrome.</p>
+</div>
+<hr class="divider">
+  <div class="quote-box">
+   <p class="quote-text">If the plan doesn’t work, change the plan but never the goal.</p> 
+   <p class="quote-author">– Dale Carnegie</p>
+   <p class="quote-explanation">Action breeds confidence and courage. Inaction breeds doubt and fear.</p>   
+</div>
+<hr class="qoute-diveder">
+<div class="quote-box">
+  <p class="quote-text">“When people speak to you, there is usually a difference between ‘Have a seat’ and ‘Find somewhere to sit.’”</p>
+  <p class="quote-author">anonimous</p>
+  <p class="quote-explanation">This is about hard work. “Have a seat” is reserved for those who have earned respect. “Find somewhere to sit” is for those still proving themselves. Work until your presence deserves a place.</p>
+</div>
+<hr class="qoute-diveder">
+
+<div class="quote-box">
+    <p class="quote-text">“Don’t let the pressure of those eating their harvest make you eat your seeds.”</p>
+    <p class="quote-author">— Unknown</p>
+    <p class="reflection">Everyone has their own season. Some are reaping because they planted earlier; don’t let their progress rush you into destroying the small beginnings meant to grow into your own harvest. Protect your pace.</p>
+</div>
+<hr class="quote-divider">
+
+<div class="quote-box">
+  <p class="quote-text">“The last stroke of the hammer breaks the stone. This doesn’t mean the first stroke was useless.”</p>
+  <p class="quote-author">mindbling</p>
+  <p class="reflection">success is rarely a sudden moment — it’s the final outcome of many small, unseen efforts.Just because progress isn’t visible at the beginning doesn’t mean nothing is happening. Every attempt, every step, every hour of dedication adds pressure to victory which is almost always the result of quiet persistence.It teaches us to value the process, not just the result.</p>
+</div>
+<hr class="quote-divider">
+</div>
+<footer class="site-footer">
+    <p> © 2025 Kelvin David - A home for quotes, stories & reflections.</p>
+  </footer>
+<script>
+    window.addEventListener("load", () => {
+        document.body.classList.add("fade-in");
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Background Video -->
+<video autoplay muted loop id="bg-video">
+    <source src="background.mp4" type="video/mp4">
+</video>
+<div class="overlay"></div>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stories | Kelvin David</title>
+  <link rel="icon" href="logo.png" type="image/png">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(120deg, #1e3c72, #2a5298);
+      color: #ffffff;
+      opacity: 0;
+      transition: opacity 0.8s ease-in-out;
+    }
+    body.fade-in{
+      opacity: 1;
+    }
+    header {
+      padding: 20px;
+      text-align: center;
+      font-size: 2.2rem;
+      font-weight: bold;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 15px;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(6px);
+    }
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 1.1rem;
+      padding-bottom: 3px;
+      border-radius: 8px;
+      transition: 0.3s;
+      margin: 0 15px;
+      position: relative;
+    }
+    nav a:hover {
+      background: rgba(255, 255, 255, 0.25);
+    }
+    nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background: yellow;
+    transition: width 0.3s ease-in-out;
+}
+nav a:hover::after {
+    width: 100%;
+}
+    .content {
+      max-width: 800px;
+      margin: 40px auto;
+      background: rgba(255, 255, 255, 0.15);
+      padding: 25px;
+      border-radius: 15px;
+      backdrop-filter: blur(6px);
+      font-size: 1.1rem;
+    }
+    h2 {
+      text-align: center;
+      border-bottom: 3px solid rgb(240, 236, 7);
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+    /* Background video styling */
+#bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1; /* keeps the video behind your content */
+}
+/* Dark overlay for readability */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45); /* adjust 0.45 to darker/lighter */
+    z-index: -1;
+}
+.textGlass {
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 20px;
+    padding: 20px 25px;
+    margin: 20px 0;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.25);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.textGlass h2{
+  margin: 0;
+  margin-bottom: 10px;
+  font-size: 1.8rem;
+}
+.textGlass h3{
+  margin-top: 20px;
+  font-size: 1.3rem;
+}
+.textGlass .moral{
+  font-style: italic;
+  opacity: 0.9;
+}
+.textGlass:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 26px rgba(0,0,0,0.45);
+}
+.site-footer {
+    margin-top: 40px;
+    padding: 25px 10px;
+    background: rgba(0,0,0,0.4);
+    backdrop-filter: blur(8px);
+    text-align: center;
+    color: #e6e6e6;
+    font-size: 0.95rem;
+    border-top: 1px solid rgba(255,255,255,0.2);
+}
+.site-footer p {
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+  </style>
+</head>
+<body>
+    <header>Morals wrapped in simple moments</header>
+</div>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="quotes.html">Quotes</a>
+  <a href="stories.html">Stories</a>
+  <a href="thoughts.html">Thoughts</a>
+</nav>
+<div class="textGlass">
+  <h2>Short Stories</h2>
+  <h3>The Barber Shop Lesson</h3>
+  <p>
+        I was on my way to the barber shop one early morning when I passed by a small open bar.
+        There sat a man, calmly sipping a beer at 7 a.m. Curiosity pushed me, and I asked,
+        “Isn’t it too early for that?”<br><br>
+        He looked at me with slow sarcasm and replied, “Oh really? And what time does the truth open?”
+        <br><br>
+        My spirit fainted.
+    </p>
+    <h4>Moral</h4>
+    <p class="moral">
+        We don’t always need to comment on other people’s choices. Everyone has a story,
+        a struggle, or a reason we know nothing about. Sometimes the best approach is simply
+        to mind our own business.
+    </p>
+</div>
+<div class="textGlass">
+  <h3>The Heavy Bag That Wasn’t Mine</h3>
+  <p>One afternoon, I was walking home when I noticed a man ahead of me struggling with a huge bag. He kept stopping, adjusting it, sighing, and mumbling to himself. Out of instinct, I hurried my steps until I reached him.
+
+“Boss, that bag looks heavy… want help?” I asked.<br>He looked at me, confused.Then he opened the bag.Inside were… empty plastic containers.Nothing more. Nothing heavy. Nothing worth sweating for.But he still looked exhausted.</br>
+“That bag is light,” I said quietly.“Yes,” he replied, “but the problems inside my head are not.”For a moment, I didn’t know what to say.There I was, ready to help carry his bag, while the real weight had nothing to do with what he was holding.He smiled at me weakly, zipped the bag, and continued walking.<br>And suddenly it hit me — sometimes what we see isn’t what someone is truly dealing with.</br></p>
+<h4>moral</h4>
+   <p class="moral">It’s easy to assume we understand someone’s struggle just by looking at their situation from the outside. But many people carry burdens we cannot see — emotional battles, silent fears, private storms. Before we judge someone’s reactions or rush to “fix” what seems wrong, we should remember:
+The real weight people carry is often invisible. Compassion first — assumptions last.</p>
+</div>
+
+    
+
+    
+</div>
+
+<script>
+    window.addEventListener("load", () => {
+        document.body.classList.add("fade-in");
+    });
+</script>
+<footer class="site-footer">
+    <p> © 2025 Kelvin David - A home for quotes, stories & reflections.</p>
+  </footer>
+</body>
+</html>

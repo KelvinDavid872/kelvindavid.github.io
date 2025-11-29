@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THINK 'BOUT IT</title>
+  <link rel="icon" href="logo.png" type="image/png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body { 
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-image: url("background 1.jpg");
+      opacity: 0;
+      transition: opacity 0.8s ease-in-out;
+    }
+    body.fade-in {
+      opacity: 1;
+    }
+    header {
+      padding: 20px;
+      text-align: center;
+      font-size: 2.5rem;
+      font-weight: bold;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 15px;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(6px);
+    }
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 1.2rem;
+      padding-bottom: 3px;
+      border-radius: 8px;
+      transition: 0.3s;
+      margin: 0 15px;
+      position: relative;
+    }
+    nav a:hover {
+      background: rgba(184, 10, 10, 0.25);
+    }
+    nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background: yellow;
+    transition: width 0.3s ease-in-out;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+    .section {
+      max-width: 800px;
+      margin: 40px auto;
+      background: rgb(255, 255, 255);
+      padding: 25px;
+      border-radius: 15px;
+      backdrop-filter: blur(30px);
+      font-size: 1.1rem;
+    }
+    h2 {
+      text-align: center;
+    }
+.fancy-heading {
+    border-bottom: 3px solid yellow;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+.title-banner {
+    width: 100%;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, rgba(0, 64, 128, 0.85), rgba(0, 128, 255, 0.7));
+    text-align: center;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    border-bottom: 3px solid rgba(255,255,255,0.2);
+}
+
+.title-banner h1 {
+    color: white;
+    font-size: 3rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin: 0;
+    font-family: castellar;
+    font-style: italic;
+    text-shadow: 0 0 8px rgba(231, 67, 67, 0.7), 0 0 16px rgba(228, 58, 58, 0.5);
+    animation: glowPulse 2.5s infinite ease-in-out;
+}
+@keyframes glowPulse{
+  0%{
+    text-shadow: 0 0 6px rgba(218, 42, 42, 0.6), 0 0 10px rgba(226, 69, 69, 0.8);
+  }
+  50%{
+    text-shadow: 0 0 14px rgb(40, 235, 22), 0 0 25px rgba(52, 211, 12, 0.8);
+  }
+  100%{
+    text-shadow: 0 0 6px rgba(255,255,255,0.6), 0 0 10px rgba(255, 255, 255, 0.4);
+  }
+}
+.site-footer {
+    margin-top: 40px;
+    padding: 25px 10px;
+    background: rgba(0,0,0,0.4);
+    backdrop-filter: blur(8px);
+    text-align: center;
+    color: #e6e6e6;
+    font-size: 0.95rem;
+    border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+.site-footer p {
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+/* Main Contact Footer */
+.contact-footer {
+    padding: 25px 10px;
+    text-align: center;
+    background: none;
+    backdrop-filter: none;
+    margin-top: 40px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.contact-footer h3 {
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+    color: #fff;
+    letter-spacing: 1px;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.contact-item {
+    color: #fff;
+    font-size: 1.2rem;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.contact-item i {
+    margin-right: 8px;
+    font-size: 1.4rem;
+}
+
+.contact-item:hover {
+    color: #ffd700; /* gold glow */
+    transform: translateY(-3px);
+}
+
+  </style>
+</head>
+<body>
+  <div class="title-banner">
+    <h1>THOUGHT PATTERN WITH KELVIN</h1>
+</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="quotes.html">Quotes</a>
+    <a href="stories.html">Moral Stories</a>
+    <a href="thoughts.html">My Thoughts</a>
+  </nav>
+
+  <div class="section">
+    <h2 class="fancy-heading">This Website Is About</h2>
+    <p>In this small corner of the internet, I gather the wisdom that shapes us—words that linger, stories that stir the heart, and thoughts that invite deeper reflection. Here, quotes become sparks of insight, moral tales unfold with gentle lessons, and personal reflections seek meaning in the everyday. This is a space for learning, questioning, growing, and finding clarity in the moments that matter most.<br>This website contains three main areas:</br></p>
+    <ul>
+      <li><strong>Quotes</strong> – The best quotes I have ever learned.</li>
+      <li><strong>Moral Stories</strong> – Short stories with powerful lessons.</li>
+      <li><strong>My Thoughts</strong> – My personal reflections and discussions on various topics.</li>
+    </ul>
+    <p>Click any of the pages above to explore.</p>
+  </div>
+<footer class="contact-footer">
+    <h3>Contact Me</h3>
+    <div class="contact-links">
+        <a href="mailto:kelvinkyalodavid@gmail.com" class="contact-item">
+            <i class="fa-solid fa-envelope"></i> Email
+        </a>
+
+        <a href="https://twitter.com/K_Arlo" target="_blank" class="contact-item">
+            <i class="fa-brands fa-twitter"></i> Twitter
+        </a>
+
+        <a href="https://wa.me/254796668420" target="_blank" class="contact-item">
+            <i class="fa-brands fa-whatsapp"></i> WhatsApp
+        </a>
+    </div>
+</footer>
+
+
+<script>
+    window.addEventListener("load", () => {
+        document.body.classList.add("fade-in");
+    });
+</script>
+  <footer class="site-footer">
+    <p> © 2025 Kelvin David - A home for quotes, stories & reflections.</p>
+  </footer>
+</body>
+</html>
